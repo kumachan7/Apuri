@@ -5,7 +5,7 @@ android {
     namespace = "com.nova.browser"
     compileSdk = 35
     defaultConfig {
-        applicationId = "com.nova.craneworld"
+        applicationId = "com.kumachan7.cranegame"
         minSdk = 23
         targetSdk = 35
         versionCode = 1
