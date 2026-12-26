@@ -1,11 +1,9 @@
 plugins {
     id("com.android.application")
 }
-
 android {
     namespace = "com.nova.browser"
     compileSdk = 35
-
     defaultConfig {
         applicationId = "com.nova.browser"
         minSdk = 23
